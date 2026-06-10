@@ -1,0 +1,256 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: sans-serif;
+  padding: 20px;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #fff;
+  color: #222;
+}
+
+h1 { margin-bottom: 16px; }
+h2 { font-size: 1.1rem; }
+
+button {
+  padding: 6px 14px;
+  border: 1px solid #999;
+  background: #f5f5f5;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.85rem;
+}
+
+button:hover { background: #e8e8e8; }
+
+.tabs {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 20px;
+  border-bottom: 2px solid #ddd;
+  padding-bottom: 8px;
+}
+
+.tabs button.active {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+.panel { display: none; }
+.panel.active { display: block; }
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 12px;
+  flex-wrap: wrap;
+}
+
+/* Course cards */
+.course {
+  border: 1px solid #ddd;
+  border-radius: 6px;
+  padding: 12px;
+  margin-bottom: 10px;
+}
+
+.course-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 8px;
+}
+
+.course-header input {
+  font-size: 1rem;
+  font-weight: 600;
+  border: none;
+  border-bottom: 1px dashed #ccc;
+  padding: 4px 0;
+  width: 200px;
+}
+
+.course-header input:focus { outline: none; border-bottom-color: #333; }
+
+.food-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  margin-bottom: 4px;
+  flex-wrap: wrap;
+}
+
+.food-row input[type="text"] {
+  border: 1px solid #ccc;
+  padding: 4px 8px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+.food-row .fname { flex: 1; min-width: 120px; }
+.food-row .funit { width: 70px; }
+
+.food-row select {
+  border: 1px solid #ccc;
+  padding: 4px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+.food-row .del {
+  background: none;
+  border: none;
+  color: #c00;
+  font-size: 1rem;
+  padding: 2px 6px;
+  cursor: pointer;
+}
+
+.add-food {
+  background: none;
+  border: 1px dashed #bbb;
+  color: #888;
+  width: 100%;
+  padding: 6px;
+  margin-top: 4px;
+  cursor: pointer;
+  border-radius: 4px;
+  font-size: 0.82rem;
+}
+
+.add-food:hover { border-color: #666; color: #333; }
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+
+th, td {
+  border: 1px solid #ddd;
+  padding: 8px 6px;
+  text-align: center;
+}
+
+th {
+  background: #f5f5f5;
+  font-weight: 600;
+}
+
+td:first-child, th:first-child { text-align: left; }
+
+td input[type="number"] {
+  border: 1px solid #ccc;
+  padding: 4px;
+  width: 55px;
+  text-align: center;
+  border-radius: 3px;
+}
+
+.total { font-weight: 700; }
+.highlight { font-weight: 700; color: #c60; }
+
+.empty {
+  text-align: center;
+  color: #999;
+  padding: 30px;
+}
+
+.table-wrap { overflow-x: auto; }
+
+/* Day sub-tabs */
+.day-tabs {
+  display: flex;
+  gap: 2px;
+  margin-bottom: 12px;
+}
+
+.day-tabs button {
+  flex: 1;
+  padding: 8px 4px;
+  font-size: 0.8rem;
+  border: 1px solid #ddd;
+  background: #f9f9f9;
+}
+
+.day-tabs button.active {
+  background: #333;
+  color: #fff;
+  border-color: #333;
+}
+
+/* Table entry rows */
+.table-entry {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+
+.table-entry label {
+  font-size: 0.8rem;
+  color: #666;
+  min-width: 40px;
+}
+
+.table-entry input {
+  border: 1px solid #ccc;
+  padding: 5px 8px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+.table-entry .t-name { width: 80px; }
+.table-entry .t-guests { width: 60px; text-align: center; }
+
+.table-entry select {
+  border: 1px solid #ccc;
+  padding: 5px 8px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+  flex: 1;
+  min-width: 100px;
+}
+
+.day-summary {
+  margin-top: 10px;
+  padding: 8px;
+  background: #f5f5f5;
+  border-radius: 4px;
+  font-size: 0.85rem;
+  color: #555;
+}
+
+/* Accept button */
+.btn-accept {
+  background: none;
+  border: 1px solid #ccc;
+  border-radius: 50%;
+  width: 28px;
+  height: 28px;
+  font-size: 0.9rem;
+  color: #aaa;
+  cursor: pointer;
+  padding: 0;
+  line-height: 26px;
+  flex-shrink: 0;
+}
+
+.btn-accept:hover { border-color: #4a4; color: #4a4; }
+.btn-accept.on { background: #4a4; color: #fff; border-color: #4a4; }
+
+.table-entry.accepted { border-left: 3px solid #4a4; background: #f6fff6; }
+
+/* Print */
+@media print {
+  .tabs, button, .add-food, .del, .row button { display: none !important; }
+  .panel { display: block !important; }
+  #courses, #reservations { display: none !important; }
+}

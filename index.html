@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Course Kitchen Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Course Kitchen Planner</h1>
+
+  <div class="tabs">
+    <button class="active" onclick="switchTab('courses',this)">Courses</button>
+    <button onclick="switchTab('reservations',this)">Reservations</button>
+    <button onclick="switchTab('daily',this)">Daily Prep</button>
+    <button onclick="switchTab('shopping',this)">Shopping List</button>
+  </div>
+
+  <!-- COURSES -->
+  <div id="courses" class="panel active">
+    <div class="row">
+      <h2>Courses</h2>
+      <button onclick="addCourse()">+ Add Course</button>
+    </div>
+    <div id="coursesList"></div>
+  </div>
+
+  <!-- RESERVATIONS -->
+  <div id="reservations" class="panel">
+    <div class="row">
+      <h2>Reservations</h2>
+      <div class="row">
+        <button onclick="changeWeek(-1)">← Prev</button>
+        <span id="weekLabel"></span>
+        <button onclick="changeWeek(1)">Next →</button>
+        <button onclick="goThisWeek()">Today</button>
+      </div>
+    </div>
+    <div class="day-tabs" id="dayTabs"></div>
+    <div id="dayContent"></div>
+  </div>
+
+  <!-- DAILY PREP -->
+  <div id="daily" class="panel">
+    <div class="row">
+      <h2>Daily Prep</h2>
+      <button onclick="window.print()">Print</button>
+    </div>
+    <div class="day-tabs" id="dailyDayTabs"></div>
+    <div id="dailyContent"></div>
+  </div>
+
+  <!-- SHOPPING LIST -->
+  <div id="shopping" class="panel">
+    <div class="row">
+      <h2>Shopping List</h2>
+      <button onclick="window.print()">Print</button>
+    </div>
+    <div id="shoppingContent"></div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
